@@ -1,1 +1,0 @@
-import{l as e}from"./index-BP_KxrnR.js";async function t(t,n){await e(`plugin:opener|open_url`,{url:t,with:n})}export{t as openUrl};
