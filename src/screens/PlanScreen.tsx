@@ -15,7 +15,7 @@ import { useApp } from '../hooks/useApp'
 import { usePlanData } from '../hooks/usePlanData'
 import { droneInsurance, dronesNeedingAttention, remindersNeedingAttention, reminderStatus, REMINDER_LABELS } from '../lib/reminders'
 import { formatDayLong, formatStamp, todayYmd } from '../lib/time'
-import { isLimited, LOCKED_MESSAGE } from '../lib/webLimits'
+import { isLimited, LOCKED_MESSAGE, PRIVACY_URL } from '../lib/webLimits'
 
 export function PlanScreen({ navigate }: { navigate: (to: string) => void }) {
   const app = useApp()
@@ -204,7 +204,11 @@ export function PlanScreen({ navigate }: { navigate: (to: string) => void }) {
         <a className="underline underline-offset-2 hover:text-fg" href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener noreferrer">
           NOAA SWPC
         </a>
-        . Alba e tramonto calcolati sul dispositivo. Le previsioni possono sbagliare: la decisione di volare è sempre del pilota.
+        . Alba e tramonto calcolati sul dispositivo. Le previsioni possono sbagliare: la decisione di volare è sempre del pilota.{' '}
+        <a className="underline underline-offset-2 hover:text-fg" href={PRIVACY_URL} target="_blank" rel="noopener noreferrer">
+          Informativa sulla privacy
+        </a>
+        .
       </p>
 
       <PlaceSheet open={placeOpen} onClose={() => setPlaceOpen(false)} />

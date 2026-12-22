@@ -11,6 +11,9 @@ export const DOWNLOAD_URLS = {
   android: 'https://github.com/Cesa028/skyplan-android/releases/latest',
 } as const
 
+/** Informativa sulla privacy pubblicata sul sito (la stessa per sito e app). */
+export const PRIVACY_URL = 'https://cesa028.github.io/skyplan-web/privacy.html'
+
 /** Su quale dispositivo è aperto il sito: decide quale app proporre. 'other' = Mac, iPhone, Linux... */
 export function visitorDevice(ua = navigator.userAgent): 'windows' | 'android' | 'other' {
   if (/android/i.test(ua)) return 'android'

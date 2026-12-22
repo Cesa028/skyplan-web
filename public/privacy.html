@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Informativa sulla privacy · Skyplan</title>
+<meta name="description" content="Come Skyplan tratta i tuoi dati: cosa resta sul dispositivo, cosa fa l'accesso con Google nelle app Windows e Android." />
+<link rel="icon" href="favicon.png" type="image/png" />
+<style>
+  :root { color-scheme: dark light; --bg:#121214; --card:#1c1c20; --line:#2c2c33; --fg:#ececf0; --muted:#a6a6b0; --primary:#5ac8fa; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f4f5f8; --card:#ffffff; --line:#dfe2e8; --fg:#16171a; --muted:#545862; --primary:#0a6fa8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 "Segoe UI Variable","Segoe UI",system-ui,-apple-system,Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:8px; }
+  header img { width:40px; height:40px; border-radius:10px; }
+  h1 { font-size:28px; line-height:1.25; margin:0; font-weight:650; }
+  h2 { font-size:19px; margin:32px 0 8px; font-weight:620; }
+  .updated { color:var(--muted); font-size:14px; margin:4px 0 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin:16px 0; }
+  .card p { margin:0; }
+  ul { padding-left:22px; margin:8px 0; }
+  li { margin:4px 0; }
+  a { color:var(--primary); }
+  code { font-family:ui-monospace,Consolas,monospace; font-size:.92em; background:var(--line); padding:1px 6px; border-radius:6px; }
+  .back { display:inline-block; margin-top:32px; }
+  footer { color:var(--muted); font-size:14px; margin-top:40px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon-192.png" alt="" />
+    <h1>Informativa sulla privacy di Skyplan</h1>
+  </header>
+  <p class="updated">Ultimo aggiornamento: 22 dicembre 2026</p>
+
+  <p>Skyplan è un'app gratuita e open source per pianificare i voli con il drone in base al meteo, sviluppata da Cesa028.
+  Esiste come <strong>sito web</strong> (questo, con funzioni limitate) e come <strong>app per Windows e per Android</strong>.
+  Skyplan non ha server propri: <strong>l'autore non riceve, non vede e non conserva nessun dato degli utenti</strong>.</p>
+
+  <div class="card"><p><strong>In breve:</strong> i tuoi dati restano sul tuo dispositivo. Solo nelle app, e solo se accedi con Google,
+  una copia viene salvata nella cartella nascosta di Skyplan nel <strong>tuo</strong> Google Drive. Nessuna pubblicità, nessun analytics, nessun cookie di tracciamento.</p></div>
+
+  <h2>Dati salvati sul dispositivo</h2>
+  <p>Impostazioni, soglie di volo, luoghi e note, droni, logbook dei voli e promemoria vengono salvati sul dispositivo:
+  nel browser per il sito, nella memoria dell'app per Windows e Android. Puoi esportarli o cancellarli in qualsiasi momento da Impostazioni.</p>
+
+  <h2>Sito web</h2>
+  <p>Il sito <strong>non offre l'accesso con Google e non sincronizza nulla</strong>: tutto resta nel browser che stai usando.
+  Se cancelli i dati del sito dal browser, si cancellano anche i dati di Skyplan.</p>
+
+  <h2>App Windows e Android: accesso con Google (facoltativo)</h2>
+  <p>Le app funzionano anche senza account. Se scegli di accedere con Google per sincronizzare i dati tra i tuoi dispositivi, Skyplan:</p>
+  <ul>
+    <li>legge il <strong>nome</strong> e l'<strong>indirizzo email</strong> del tuo account Google (ambiti <code>openid</code>, <code>email</code>, <code>profile</code>),
+      solo per mostrarti con quale account sei collegato;</li>
+    <li>usa il permesso <code>https://www.googleapis.com/auth/drive.appdata</code> per salvare <strong>un solo file</strong> con i tuoi dati di Skyplan
+      nella cartella nascosta dell'app nel tuo Google Drive. Con questo permesso Skyplan <strong>non può vedere, leggere o modificare
+      gli altri file</strong> del tuo Drive, e il file non compare tra i tuoi documenti.</li>
+  </ul>
+  <p>Questi dati viaggiano solo tra il tuo dispositivo e il tuo account Google, su connessione cifrata. Non vengono inviati all'autore
+  né a terzi, non vengono venduti, non sono usati per pubblicità, profilazione o addestramento di modelli di intelligenza artificiale.
+  Su Windows il token di accesso è custodito in Gestione credenziali di Windows; su Android lo gestisce l'account Google del telefono.</p>
+  <p>L'uso e il trasferimento ad altre app dei dati ricevuti dalle API di Google rispettano le
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  compresi i requisiti di uso limitato (<em>Limited Use</em>).</p>
+
+  <h2>Come uscire e cancellare i dati</h2>
+  <ul>
+    <li>Nell'app: <strong>Impostazioni → Esci</strong>. Puoi scegliere di cancellare anche la copia su Google Drive.</li>
+    <li>Puoi revocare l'accesso di Skyplan al tuo account in qualsiasi momento da
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Impostazioni → Cancella tutti i dati</strong> elimina tutto dal dispositivo.</li>
+  </ul>
+
+  <h2>Altri servizi contattati</h2>
+  <p>Per funzionare, Skyplan contatta questi servizi esterni, senza inviare dati del tuo account:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> (open-meteo.com): riceve le coordinate del luogo scelto, per le previsioni meteo.</li>
+    <li><strong>Photon / OpenStreetMap</strong> (photon.komoot.io) e, se non risponde, <strong>Open-Meteo Geocoding</strong>: ricevono il nome del luogo
+      che cerchi e la posizione del luogo attivo, per mostrare prima i risultati vicini.</li>
+    <li><strong>NOAA SWPC</strong> (swpc.noaa.gov): Skyplan scarica i dati pubblici dell'indice Kp, senza inviare dati.</li>
+    <li>Solo app Windows: <strong>Servizio Meteo dell'Aeronautica Militare</strong> (meteoam.it) riceve le coordinate del luogo, per il confronto delle previsioni.</li>
+    <li>Solo app: <strong>GitHub</strong> (github.com), per controllare se c'è una nuova versione e scaricarla. La richiesta non contiene dati tuoi.</li>
+  </ul>
+  <p>La tua posizione ("Usa la mia posizione") viene chiesta solo quando premi il pulsante e usata solo come coordinate per il meteo.</p>
+
+  <h2>Dati salvati solo sul dispositivo nelle app</h2>
+  <ul>
+    <li><strong>Accesso D-Flight</strong> (facoltativo): se salvi utente e password D-Flight per l'accesso rapido alla mappa, restano in
+      Gestione credenziali di Windows o nel Keystore di Android e vengono inviati solo a d-flight.it quando apri la mappa. Non vengono sincronizzati.</li>
+    <li><strong>Blocco dell'app</strong>: impronta, volto, PIN o passkey sono gestiti da Windows o da Android; Skyplan non li vede e salva al massimo
+      l'identificativo pubblico della passkey.</li>
+    <li><strong>Notifiche</strong> dei promemoria: sono programmate sul dispositivo, senza server.</li>
+  </ul>
+
+  <h2>Minori</h2>
+  <p>Skyplan non è rivolta ai minori di 14 anni e non raccoglie consapevolmente dati che li riguardano.</p>
+
+  <h2>Modifiche e contatti</h2>
+  <p>Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con la data aggiornata.
+  Per domande o richieste: <a href="https://github.com/Cesa028/skyplan-web/issues">github.com/Cesa028/skyplan-web/issues</a>.
+  Il codice sorgente è pubblico: <a href="https://github.com/Cesa028/skyplan">Windows</a>,
+  <a href="https://github.com/Cesa028/skyplan-android">Android</a>, <a href="https://github.com/Cesa028/skyplan-web">sito</a>.</p>
+
+  <a class="back" href="./">← Torna a Skyplan</a>
+
+  <footer>© 2026 Cesa028 · Skyplan è software libero con licenza MIT · Skyplan non è affiliata a Google, ENAC, D-Flight o DJI.</footer>
+</main>
+</body>
+</html>

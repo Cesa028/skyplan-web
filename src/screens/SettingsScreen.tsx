@@ -14,6 +14,7 @@ import { kmhToUnit, unitLabel, unitToKmh } from '../lib/units'
 export { APP_VERSION } from '../lib/version'
 import { APP_VERSION } from '../lib/version'
 import { UpdateCard } from '../components/UpdateCard'
+import { isLimited, PRIVACY_URL } from '../lib/webLimits'
 
 export function SettingsScreen() {
   return (
@@ -338,10 +339,22 @@ function AboutCard() {
       <p className="text-sm text-muted">© {new Date().getFullYear()} Cesa028 · Licenza MIT</p>
       <h3 className="mt-3 text-sm font-semibold">Privacy</h3>
       <p className="text-sm text-muted">
-        I dati restano sul dispositivo. Se accedi con Google, una copia viene salvata nella cartella nascosta di Skyplan nel{' '}
-        <strong className="text-fg">tuo</strong> Google Drive: nessun altro server la riceve. Le altre richieste in rete sono: le coordinate
+        {isLimited ? (
+          <>I dati restano in questo browser: il sito non ha l'accesso con Google e non sincronizza nulla (lo fanno solo le app Windows e Android). </>
+        ) : (
+          <>
+            I dati restano sul dispositivo. Se accedi con Google, una copia viene salvata nella cartella nascosta di Skyplan nel{' '}
+            <strong className="text-fg">tuo</strong> Google Drive: nessun altro server la riceve.{' '}
+          </>
+        )}
+        Le altre richieste in rete sono: le coordinate
         del luogo scelto a Open-Meteo per il meteo, il nome cercato (con la posizione del luogo attivo, per mostrare prima i risultati vicini) al servizio di ricerca di OpenStreetMap Photon, o a quello di Open-Meteo se non risponde, e il download dei dati Kp
         pubblici da NOAA. Nelle app, a ogni apertura, Skyplan chiede a GitHub qual è l'ultima versione (senza inviare dati tuoi).
+      </p>
+      <p className="mt-1 text-sm">
+        <a className={link} href={PRIVACY_URL} target="_blank" rel="noopener noreferrer">
+          Leggi l'informativa sulla privacy completa
+        </a>
       </p>
       <h3 className="mt-3 text-sm font-semibold">Fonti e crediti</h3>
       <ul className="mt-1 list-disc space-y-0.5 pl-5 text-sm text-muted">
